@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "ec4056f2844a05398160807e37b020e892c313d026a30e69ae62c9150efbd91b",
-      "source": {
-        "revision": "1f0a2b8423b647b76921da0c510149f961028cf3",
-        "path": "README.md",
-        "sha256": "d44d83c78c81286ff3813ba2fd9e90a67feddc0f25a7851b8407e59289dd3510",
-        "authors": [
-          "Manting Guo",
-          "Peiru Kuang",
-          "Yan Wang"
-        ],
-        "locator": "p. 5, Corollary 1.6",
-        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
-      },
       "reading": {
         "en": {
           "statement": "Fix $q\\ge2$ and $D\\subseteq\\mathbb N$ containing a positive integer. Let $\\beta=\\max_{r\\in D}r/q^r$. Then $\\log f_D^{(q)}(d)/(q^d\\log d)\\to\\beta$. In a uniform such partition the fraction of vertices covered by maximizing dimensions tends to one in probability.",
@@ -37,7 +23,45 @@
           "title": "有限字母表坐标划分中的主导维数",
           "value": "同一极值同时决定增长率与集中性。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero may belong to the dimension set but cannot maximize the positive ratio.",
+        "correspondence": {
+          "conclusion": "Fix $q\\ge2$ and $D\\subseteq\\mathbb N$ containing a positive integer. Let $\\beta=\\max_{r\\in D}r/q^r$. Then $\\log f_D^{(q)}(d)/(q^d\\log d)\\to\\beta$. In a uniform such partition the fraction of vertices covered by maximizing dimensions tends to one in probability.",
+          "correspondence": "The maximum is witnessed in the dimension set and the probability uses the union of all maximizing dimensions.",
+          "definitions": "A coordinate subcube of $[q]^d$ fixes some coordinates and leaves the others free. Its dimension is the number free. Write $f_D^{(q)}(d)$ for partitions allowing dimensions in $D$, omitting the subscript for unrestricted dimensions.",
+          "hypotheses": "A coordinate subcube of $[q]^d$ fixes some coordinates and leaves the others free. Its dimension is the number free. Write $f_D^{(q)}(d)$ for partitions allowing dimensions in $D$, omitting the subscript for unrestricted dimensions.",
+          "reviewer": "site-review--eJqHQWNlQjsrtu9knXMrqgShZuDtOg7ND8D9EOS9AI",
+          "scope": "p. 5, Corollary 1.6",
+          "source_statement": "Corollary 1.6 . Fix q\\geq 2 and a set \\mathcal{D}\\subseteq\\mathbb{Z}_{\\geq 0} containing a positive integer. Write \\beta=\\max_{r\\in\\mathcal{D}}r/q^{r} and I=\\{r\\in\\mathcal{D}:r/q^{r}=\\beta\\} . Then \\log f^{(q)}_{\\mathcal{D}}(d)=(\\beta+o(1))q^{d}\\log d . In a uniformly random partition, parts with dimensions in I cover all but o(q^{d}) vertices with probability tending to one."
+        },
+        "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+        "domains": "A coordinate subcube of $[q]^d$ fixes some coordinates and leaves the others free. Its dimension is the number free. Write $f_D^{(q)}(d)$ for partitions allowing dimensions in $D$, omitting the subscript for unrestricted dimensions.",
+        "evidence": {
+          "audit_sha256": "34da716cfdc23badf7978ec6887e64208455ce601d23fb536e685528a155f5e2",
+          "owner_pull_request": 1,
+          "proposal_sha256": "6e5186bd248712721fc11fab50b1713cda438f4ad37bad093a09c409a1debbe4"
+        },
+        "nonvacuity": "Any fixed positive allowed dimension tiles all sufficiently large cubes.",
+        "preparer": "site-publication-1f0a2b8423b647b76921da0c510149f961028cf3",
+        "reviewer": "site-review--eJqHQWNlQjsrtu9knXMrqgShZuDtOg7ND8D9EOS9AI",
+        "source_sha256": "d44d83c78c81286ff3813ba2fd9e90a67feddc0f25a7851b8407e59289dd3510",
+        "target_digest": "ec4056f2844a05398160807e37b020e892c313d026a30e69ae62c9150efbd91b"
+      },
+      "source": {
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 5, Corollary 1.6",
+        "path": "README.md",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+        "revision": "1f0a2b8423b647b76921da0c510149f961028cf3",
+        "sha256": "d44d83c78c81286ff3813ba2fd9e90a67feddc0f25a7851b8407e59289dd3510"
+      },
+      "state": "ready",
+      "target_digest": "ec4056f2844a05398160807e37b020e892c313d026a30e69ae62c9150efbd91b"
     }
   }
 }
