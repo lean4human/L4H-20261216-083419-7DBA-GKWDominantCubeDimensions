@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-083419-7DBA-GKWDominantCubeDimensions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "ec4056f2844a05398160807e37b020e892c313d026a30e69ae62c9150efbd91b",
+      "source": {
+        "revision": "1f0a2b8423b647b76921da0c510149f961028cf3",
+        "path": "README.md",
+        "sha256": "d44d83c78c81286ff3813ba2fd9e90a67feddc0f25a7851b8407e59289dd3510",
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 5, Corollary 1.6",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "Fix $q\\ge2$ and $D\\subseteq\\mathbb N$ containing a positive integer. Let $\\beta=\\max_{r\\in D}r/q^r$. Then $\\log f_D^{(q)}(d)/(q^d\\log d)\\to\\beta$. In a uniform such partition the fraction of vertices covered by maximizing dimensions tends to one in probability.",
+          "title": "Dominant dimensions of coordinate partitions over finite alphabets",
+          "value": "The same maximization determines growth and concentration."
+        },
+        "zh": {
+          "statement": "固定 $q\\ge2$ 及包含正整数的 $D\\subseteq\\mathbb N$，令 $\\beta=\\max_{r\\in D}r/q^r$。则 $\\log f_D^{(q)}(d)/(q^d\\log d)\\to\\beta$。均匀随机划分中，达到最大值的维数覆盖的顶点比例依概率趋于一。",
+          "title": "有限字母表坐标划分中的主导维数",
+          "value": "同一极值同时决定增长率与集中性。"
+        }
+      }
+    }
+  }
 }
