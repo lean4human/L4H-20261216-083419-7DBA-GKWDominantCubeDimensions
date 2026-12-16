@@ -1,0 +1,77 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Corollary 1.6 . Fix q\\geq 2 and a set \\mathcal{D}\\subseteq\\mathbb{Z}_{\\geq 0} containing a positive integer. Write \\beta=\\max_{r\\in\\mathcal{D}}r/q^{r} and I=\\{r\\in\\mathcal{D}:r/q^{r}=\\beta\\} . Then \\log f^{(q)}_{\\mathcal{D}}(d)=(\\beta+o(1))q^{d}\\log d . In a uniformly random partition, parts with dimensions in I cover all but o(q^{d}) vertices with probability tending to one.",
+      "id": "subcube-5",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ q : ℕ, 2 ≤ q → ∀ D : Set ℕ, (∃ r ∈ D, 0 < r) →\n    ∃ β : ℝ, (∃ r ∈ D, (r : ℝ) / (q : ℝ)^r = β) ∧\n      (∀ r ∈ D, (r : ℝ) / (q : ℝ)^r ≤ β) ∧\n      Tendsto (fun d : ℕ => Real.log (gkwF q d D) / ((q : ℝ)^d * Real.log d)) atTop (𝓝 β) ∧\n      ∀ ε : ℝ, 0 < ε → Tendsto (fun d : ℕ =>\n        gkwProb (d := d) (q := q) D fun P =>\n          (1-ε) * (q : ℝ)^d < (gkwCovered P {r ∈ D | (r : ℝ)/(q : ℝ)^r = β} : ℝ))\n        atTop (𝓝 1)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-1f0a2b8423b647b76921da0c510149f961028cf3",
+  "reading": {
+    "en": {
+      "contribution": "Dominant dimensions of coordinate partitions over finite alphabets.",
+      "credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+      "motivation": "The same maximization determines growth and concentration.",
+      "statement": "Fix $q\\ge2$ and $D\\subseteq\\mathbb N$ containing a positive integer. Let $\\beta=\\max_{r\\in D}r/q^r$. Then $\\log f_D^{(q)}(d)/(q^d\\log d)\\to\\beta$. In a uniform such partition the fraction of vertices covered by maximizing dimensions tends to one in probability.",
+      "title": "Dominant dimensions of coordinate partitions over finite alphabets"
+    },
+    "zh": {
+      "contribution": "有限字母表坐标划分中的主导维数。",
+      "credit": "Guo、Kuang 和 Wang 在原文中给出了证明。",
+      "motivation": "同一极值同时决定增长率与集中性。",
+      "statement": "固定 $q\\ge2$ 及包含正整数的 $D\\subseteq\\mathbb N$，令 $\\beta=\\max_{r\\in D}r/q^r$。则 $\\log f_D^{(q)}(d)/(q^d\\log d)\\to\\beta$。均匀随机划分中，达到最大值的维数覆盖的顶点比例依概率趋于一。",
+      "title": "有限字母表坐标划分中的主导维数"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-083419-7DBA-GKWDominantCubeDimensions",
+  "review_scope": {
+    "boundary_cases": "Zero may belong to the dimension set but cannot maximize the positive ratio.",
+    "correspondence": {
+      "conclusion": "Fix $q\\ge2$ and $D\\subseteq\\mathbb N$ containing a positive integer. Let $\\beta=\\max_{r\\in D}r/q^r$. Then $\\log f_D^{(q)}(d)/(q^d\\log d)\\to\\beta$. In a uniform such partition the fraction of vertices covered by maximizing dimensions tends to one in probability.",
+      "correspondence": "The maximum is witnessed in the dimension set and the probability uses the union of all maximizing dimensions.",
+      "definitions": "A coordinate subcube of $[q]^d$ fixes some coordinates and leaves the others free. Its dimension is the number free. Write $f_D^{(q)}(d)$ for partitions allowing dimensions in $D$, omitting the subscript for unrestricted dimensions.",
+      "hypotheses": "A coordinate subcube of $[q]^d$ fixes some coordinates and leaves the others free. Its dimension is the number free. Write $f_D^{(q)}(d)$ for partitions allowing dimensions in $D$, omitting the subscript for unrestricted dimensions.",
+      "reviewer": "site-review--eJqHQWNlQjsrtu9knXMrqgShZuDtOg7ND8D9EOS9AI",
+      "scope": "p. 5, Corollary 1.6",
+      "source_statement": "Corollary 1.6 . Fix q\\geq 2 and a set \\mathcal{D}\\subseteq\\mathbb{Z}_{\\geq 0} containing a positive integer. Write \\beta=\\max_{r\\in\\mathcal{D}}r/q^{r} and I=\\{r\\in\\mathcal{D}:r/q^{r}=\\beta\\} . Then \\log f^{(q)}_{\\mathcal{D}}(d)=(\\beta+o(1))q^{d}\\log d . In a uniformly random partition, parts with dimensions in I cover all but o(q^{d}) vertices with probability tending to one."
+    },
+    "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+    "domains": "A coordinate subcube of $[q]^d$ fixes some coordinates and leaves the others free. Its dimension is the number free. Write $f_D^{(q)}(d)$ for partitions allowing dimensions in $D$, omitting the subscript for unrestricted dimensions.",
+    "nonvacuity": "Any fixed positive allowed dimension tiles all sufficiently large cubes.",
+    "preparer": "site-publication-1f0a2b8423b647b76921da0c510149f961028cf3",
+    "reviewer": "site-review--eJqHQWNlQjsrtu9knXMrqgShZuDtOg7ND8D9EOS9AI",
+    "source_sha256": "d44d83c78c81286ff3813ba2fd9e90a67feddc0f25a7851b8407e59289dd3510",
+    "target_digest": "ec4056f2844a05398160807e37b020e892c313d026a30e69ae62c9150efbd91b"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Manting Guo",
+      "Peiru Kuang",
+      "Yan Wang"
+    ],
+    "locator": "p. 5, Corollary 1.6",
+    "path": "README.md",
+    "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+    "revision": "1f0a2b8423b647b76921da0c510149f961028cf3",
+    "sha256": "d44d83c78c81286ff3813ba2fd9e90a67feddc0f25a7851b8407e59289dd3510"
+  },
+  "source_digest": "d44d83c78c81286ff3813ba2fd9e90a67feddc0f25a7851b8407e59289dd3510",
+  "sources": {
+    "README.md": {
+      "sha256": "d44d83c78c81286ff3813ba2fd9e90a67feddc0f25a7851b8407e59289dd3510"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen Filter Topology\nopen scoped Classical\n\nabbrev GKWPoint (q d : ℕ) := Fin d → Fin q\n\ndef gkwCube {q d : ℕ} (B : Set (GKWPoint q d)) (r : ℕ) : Prop :=\n  ∃ (S : Finset (Fin d)) (a : GKWPoint q d),\n    S.card = r ∧ B = {x | ∀ i, i ∉ S → x i = a i}\n\ndef gkwPartitions (q d : ℕ) (D : Set ℕ) (A : Set (GKWPoint q d)) :=\n  {P : Set (Set (GKWPoint q d)) |\n    (∀ B ∈ P, ∃ r ∈ D, gkwCube B r) ∧\n    P.Pairwise Disjoint ∧ ⋃₀ P = A}\n\nnoncomputable def gkwF (q d : ℕ) (D : Set ℕ) : ℝ :=\n  (gkwPartitions q d D Set.univ).ncard\n\nnoncomputable def gkwN (d : ℕ) : ℝ := (2 : ℝ)^(d-1)\nnoncomputable def gkwP : ℝ := Real.sqrt 3 - 1\nnoncomputable def gkwAlpha : ℝ := (1 - gkwP) / 2\nnoncomputable def gkwGamma : ℝ := -Real.log gkwP - gkwAlpha\nnoncomputable def gkwCount {q d : ℕ} (P : Set (Set (GKWPoint q d))) (r : ℕ) :=\n  {B ∈ P | gkwCube B r}.ncard\n\nnoncomputable def gkwCovered {q d : ℕ} (P : Set (Set (GKWPoint q d))) (I : Set ℕ) :=\n  {v | ∃ B ∈ P, v ∈ B ∧ ∃ r ∈ I, gkwCube B r}.ncard\n\nnoncomputable def gkwProb {q d : ℕ} (D : Set ℕ)\n    (E : Set (Set (GKWPoint q d)) → Prop) : ℝ :=\n  ({P ∈ gkwPartitions q d D Set.univ | E P}.ncard : ℝ) / gkwF q d D\n\ndef gkwSide {d : ℕ} (v : GKWPoint 2 d) : ℕ :=\n  (∑ i, (v i).val) % 2\n\ndef gkwBalanced {d : ℕ} (A : Set (GKWPoint 2 d)) (b : ℕ) : Prop :=\n  ∀ j : ℕ, j < 2 → {v ∈ A | gkwSide v = j}.ncard = b\n\nnoncomputable def gkwPsi (q x : ℝ) : ℝ :=\n  Real.log (1 + q/2)/2 - x - (1-2*x)/2 * Real.log (1-2*x) - x * Real.log q\n\ndef wishpool_target_prop : Prop :=\n  ∀ q : ℕ, 2 ≤ q → ∀ D : Set ℕ, (∃ r ∈ D, 0 < r) →\n    ∃ β : ℝ, (∃ r ∈ D, (r : ℝ) / (q : ℝ)^r = β) ∧\n      (∀ r ∈ D, (r : ℝ) / (q : ℝ)^r ≤ β) ∧\n      Tendsto (fun d : ℕ => Real.log (gkwF q d D) / ((q : ℝ)^d * Real.log d)) atTop (𝓝 β) ∧\n      ∀ ε : ℝ, 0 < ε → Tendsto (fun d : ℕ =>\n        gkwProb (d := d) (q := q) D fun P =>\n          (1-ε) * (q : ℝ)^d < (gkwCovered P {r ∈ D | (r : ℝ)/(q : ℝ)^r = β} : ℝ))\n        atTop (𝓝 1)\n",
+    "state": "preparing",
+    "target_digest": "ec4056f2844a05398160807e37b020e892c313d026a30e69ae62c9150efbd91b"
+  },
+  "target_id": "proposition"
+}

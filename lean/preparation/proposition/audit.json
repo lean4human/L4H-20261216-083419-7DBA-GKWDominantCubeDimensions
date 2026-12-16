@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimension zero may belong to the set without any effect.",
+      "clause": "subcube-5",
+      "conclusion": "Both the growth rate and the coverage statement are asserted.",
+      "definitions": "The maximum is attained and bounds all other ratios.",
+      "dependencies": "Uses limits and the subcubes of words over a finite alphabet.",
+      "hypotheses": "The set of dimensions must contain a positive number.",
+      "nonvacuity": "A positive allowed dimension gives partitions of large cubes.",
+      "quantifiers": "All alphabet sizes from two on and all such sets are covered.",
+      "scope_and_credit": "The credit to Guo, Kuang and Wang matches the edition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6e5186bd248712721fc11fab50b1713cda438f4ad37bad093a09c409a1debbe4",
+  "repository": "lean4human/L4H-20261216-083419-7DBA-GKWDominantCubeDimensions",
+  "reviewer_operation": "site-review--eJqHQWNlQjsrtu9knXMrqgShZuDtOg7ND8D9EOS9AI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The corollary has two parts for every alphabet size from two on and every set of dimensions with a positive member. The target states the existence of the maximum, the limit of the normalized logarithm, and that parts of maximizing dimensions cover almost all vertices with probability tending to one.",
+  "source_digest": "d44d83c78c81286ff3813ba2fd9e90a67feddc0f25a7851b8407e59289dd3510",
+  "target_id": "proposition"
+}
